@@ -1,0 +1,17 @@
+name: lab4
+description: Лабораторна робота 4. Модульний застосунок розкладу: файли, HTTP-клієнт і HTTP-сервіс.
+version: 1.0.0
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  args: ^2.4.0
+  http: ^1.2.0
+  path: ^1.9.0
+  shelf: ^1.4.0
+  shelf_router: ^1.1.4
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0
