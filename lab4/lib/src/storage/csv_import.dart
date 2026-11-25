@@ -10,9 +10,11 @@ import '../model/lesson.dart';
 ///
 /// Конвеєр: `openRead` дає байти, `utf8.decoder` перетворює їх на текст,
 /// `LineSplitter` ділить текст на рядки.
-Stream<String> readLines(String path) => File(
-  path,
-).openRead().transform(utf8.decoder).transform(const LineSplitter());
+Stream<String> readLines(String path) =>
+    File(path)
+        .openRead()
+        .transform(utf8.decoder)
+        .transform(const LineSplitter());
 
 /// Результат імпорту: коректні заняття та опис проблемних рядків.
 typedef ImportResult = ({List<Lesson> lessons, List<String> problems});

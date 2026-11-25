@@ -30,7 +30,6 @@ enum Weekday {
   /// Шукає день за українською назвою або за ім’ям константи (`monday`).
   ///
   /// Повертає `null`, якщо такого дня немає.
-  static Weekday? tryParse(String text) => values
-      .where((day) => day.label == text || day.name == text)
-      .firstOrNull;
+  static Weekday? tryParse(String text) =>
+      values.where((day) => day.label == text || day.name == text).firstOrNull;
 }

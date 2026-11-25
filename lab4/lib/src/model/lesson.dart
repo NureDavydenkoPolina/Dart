@@ -33,9 +33,7 @@ class const Lesson(
   final int startMinutes,
   final String room,
   final DateTime addedOn,
-) extends Entity
-    with Printable {
-
+) extends Entity with Printable {
   static final Map<String, Lesson> _cache = {};
 
   /// Розбирає рядок CSV у заняття.
@@ -100,7 +98,8 @@ class const Lesson(
   /// Порожній список означає, що заняття коректне. Дата [now] потрібна,
   /// щоб відсікти дати з майбутнього.
   List<String> validate({required DateTime now}) => [
-    if (startMinutes < earliestStartMinutes || startMinutes > latestStartMinutes)
+    if (startMinutes < earliestStartMinutes ||
+        startMinutes > latestStartMinutes)
       'початок ${startMinutes.asClock} поза межами '
           '${earliestStartMinutes.asClock}–${latestStartMinutes.asClock}',
     if (addedOn.isAfter(now)) 'дата запису ${addedOn.asIsoDate} у майбутньому',
