@@ -10,3 +10,4 @@ export 'src/model/weekday.dart';
 export 'src/paths.dart';
 export 'src/storage/csv_import.dart';
 export 'src/storage/lesson_store.dart';
+export 'src/network/holiday_api.dart';
