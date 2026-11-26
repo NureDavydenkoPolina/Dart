@@ -1,0 +1,130 @@
+{
+  "lessons": [
+    {
+      "subject": "Програмування мовою Dart",
+      "teacher": "Баличев М.Д.",
+      "type": "лекція",
+      "day": "monday",
+      "startMinutes": 510,
+      "room": "Ж-301",
+      "addedOn": "2026-09-01"
+    },
+    {
+      "subject": "Програмування мовою Dart",
+      "teacher": "Баличев М.Д.",
+      "type": "лабораторна",
+      "day": "wednesday",
+      "startMinutes": 610,
+      "room": "Л-204",
+      "addedOn": "2026-09-01"
+    },
+    {
+      "subject": "Якість ПЗ та тестування",
+      "teacher": "Коваленко О.П.",
+      "type": "лекція",
+      "day": "tuesday",
+      "startMinutes": 610,
+      "room": "Ж-205",
+      "addedOn": "2026-09-01"
+    },
+    {
+      "subject": "Якість ПЗ та тестування",
+      "teacher": "Коваленко О.П.",
+      "type": "лабораторна",
+      "day": "thursday",
+      "startMinutes": 710,
+      "room": "Л-210",
+      "addedOn": "2026-09-01"
+    },
+    {
+      "subject": "Бази даних",
+      "teacher": "Шевченко Т.М.",
+      "type": "лекція",
+      "day": "monday",
+      "startMinutes": 610,
+      "room": "Ж-301",
+      "addedOn": "2026-09-02"
+    },
+    {
+      "subject": "Бази даних",
+      "teacher": "Шевченко Т.М.",
+      "type": "практика",
+      "day": "tuesday",
+      "startMinutes": 710,
+      "room": "Л-112",
+      "addedOn": "2026-09-02"
+    },
+    {
+      "subject": "Алгоритми та структури даних",
+      "teacher": "Мельник В.А.",
+      "type": "лекція",
+      "day": "wednesday",
+      "startMinutes": 510,
+      "room": "Ж-205",
+      "addedOn": "2026-09-02"
+    },
+    {
+      "subject": "Алгоритми та структури даних",
+      "teacher": "Мельник В.А.",
+      "type": "практика",
+      "day": "thursday",
+      "startMinutes": 610,
+      "room": "Л-112",
+      "addedOn": "2026-09-02"
+    },
+    {
+      "subject": "Англійська мова",
+      "teacher": "Бондаренко Л.С.",
+      "type": "практика",
+      "day": "friday",
+      "startMinutes": 510,
+      "room": "Г-305",
+      "addedOn": "2026-09-03"
+    },
+    {
+      "subject": "Дискретна математика",
+      "teacher": "Ткаченко Р.Ю.",
+      "type": "лекція",
+      "day": "friday",
+      "startMinutes": 610,
+      "room": "Ж-301",
+      "addedOn": "2026-09-03"
+    },
+    {
+      "subject": "Дискретна математика",
+      "teacher": "Ткаченко Р.Ю.",
+      "type": "практика",
+      "day": "tuesday",
+      "startMinutes": 810,
+      "room": "Г-310",
+      "addedOn": "2026-09-03"
+    },
+    {
+      "subject": "Операційні системи",
+      "teacher": "Савченко Д.І.",
+      "type": "лекція",
+      "day": "thursday",
+      "startMinutes": 810,
+      "room": "Ж-205",
+      "addedOn": "2026-09-04"
+    },
+    {
+      "subject": "Операційні системи",
+      "teacher": "Савченко Д.І.",
+      "type": "лабораторна",
+      "day": "monday",
+      "startMinutes": 810,
+      "room": "Л-204",
+      "addedOn": "2026-09-04"
+    },
+    {
+      "subject": "Фізична культура",
+      "teacher": "Руденко А.М.",
+      "type": "практика",
+      "day": "wednesday",
+      "startMinutes": 810,
+      "room": "Спортзал",
+      "addedOn": "2026-09-04"
+    }
+  ]
+}
